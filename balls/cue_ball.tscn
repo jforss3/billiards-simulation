@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b7wnyd4nhusvr"]
+
+[ext_resource type="PackedScene" uid="uid://4s0svmgu0lhv" path="res://assets/balls/cue_ball_model.blend" id="1_d36bn"]
+[ext_resource type="PackedScene" uid="uid://de0ufpmesm0nj" path="res://balls/ball.tscn" id="1_p4dqt"]
+[ext_resource type="Script" uid="uid://bh52j0svtc36o" path="res://balls/cue_ball.gd" id="2_0h2bs"]
+
+[node name="cue_ball" unique_id=19147682 groups=["cue ball"] instance=ExtResource("1_p4dqt")]
+collision_mask = 15
+script = ExtResource("2_0h2bs")
+
+[node name="cue_ball_model" parent="." index="1" unique_id=1769234439 instance=ExtResource("1_d36bn")]

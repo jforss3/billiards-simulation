@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://be4golhqtp6ga"]
+
+[ext_resource type="PackedScene" uid="uid://de0ufpmesm0nj" path="res://balls/ball.tscn" id="1_l7poq"]
+[ext_resource type="PackedScene" uid="uid://ob150irwrow4" path="res://assets/balls/nine_ball_model.blend" id="2_mfm67"]
+
+[node name="nine_ball" unique_id=19147682 instance=ExtResource("1_l7poq")]
+
+[node name="nine_ball_model" parent="." index="1" unique_id=493846663 instance=ExtResource("2_mfm67")]

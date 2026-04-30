@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bf5st6c6hlt7b"]
+
+[ext_resource type="PackedScene" uid="uid://de0ufpmesm0nj" path="res://balls/ball.tscn" id="1_lpluq"]
+[ext_resource type="PackedScene" uid="uid://v4jcjsqhtdyu" path="res://assets/balls/three_ball_orange_model.blend" id="2_m3kfc"]
+
+[node name="three_ball_orange" unique_id=19147682 instance=ExtResource("1_lpluq")]
+
+[node name="three_ball_orange_model" parent="." index="1" unique_id=1146065076 instance=ExtResource("2_m3kfc")]

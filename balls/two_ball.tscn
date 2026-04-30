@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ddewdli3cb2vr"]
+
+[ext_resource type="PackedScene" uid="uid://de0ufpmesm0nj" path="res://balls/ball.tscn" id="1_ero37"]
+[ext_resource type="PackedScene" uid="uid://cami8aqxao4sm" path="res://assets/balls/two_ball_model.blend" id="2_dulua"]
+
+[node name="two_ball" unique_id=19147682 instance=ExtResource("1_ero37")]
+
+[node name="two_ball_model" parent="." index="1" unique_id=177775781 instance=ExtResource("2_dulua")]

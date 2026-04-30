@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dcdw87hudsn3t"]
+
+[ext_resource type="Script" uid="uid://bw2bcwyk6j4uq" path="res://cue/cue.gd" id="1_eb76i"]
+[ext_resource type="PackedScene" uid="uid://bl5rf7kdgt4ee" path="res://assets/cue_model.blend" id="1_oili1"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_oili1"]
+radius = 0.006
+
+[node name="cue" type="CharacterBody3D" unique_id=915948146]
+collision_layer = 2
+script = ExtResource("1_eb76i")
+metadata/_edit_group_ = true
+
+[node name="cue_model" parent="." unique_id=1192519663 instance=ExtResource("1_oili1")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1358629510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.730221)
+shape = SubResource("SphereShape3D_oili1")
+
+[editable path="cue_model"]
